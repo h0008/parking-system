@@ -1,0 +1,9 @@
+target/
+*.iml
+.idea/
+.vscode/
+*.class
+*.log
+/.mvn
+/.idea
+/app.jar
